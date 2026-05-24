@@ -19,4 +19,4 @@ A beginner PHP and MySQL Student Management System.
 
 ## Author
 
-Your Name
+Lesedi Lusenga
